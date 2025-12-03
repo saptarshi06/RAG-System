@@ -1,0 +1,17 @@
+# Python cache and junk files
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+cred/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local data and experiments
+Dummy_data/
+ragembedDB/
+
+# OS junk
+Thumbs.db
