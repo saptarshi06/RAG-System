@@ -37,3 +37,4 @@ A lightweight LLM-powered product chatbot designed to answer product-related que
 pip install -r requirements.txt
 
 
+"Assignment 3: Fork and PR demo" 
